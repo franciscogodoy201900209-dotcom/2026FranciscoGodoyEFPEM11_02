@@ -1,0 +1,165 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+header{
+    padding:1em;
+}
+table{
+    margin:auto;
+    width:60%;
+    margin-top:1em;
+}
+table,th,td{
+    border:1px solid #ccc;
+    border-collapse: collapse;
+    padding:10px;
+    text-align:left;
+    text-align: center;
+}
+
+nav{
+    background-color:rgba(0,0,0,0.6);
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+nav a{
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+nav li{
+    display: inline;
+}
+nav a:hover{
+    text-decoration: underline;
+    font-size:1.2em;
+    transition: all 0.3s ease;
+}
+
+.uno{
+    background-color: #e74c3c;
+}
+
+.dos{
+    background-color: #3498db;
+}
+.tres{
+    background-color: #2ecc71;
+}
+.cuatro{
+    background-color: #f1c40f;
+}
+.cinco{
+    background-color: #9b59b6;
+    color:white;
+}
+.seis{
+    background-color: #e67e22;
+}
+.siete{
+    background-color: #1abc9c;
+}
+
+.actividad1 td{
+    padding:1.2em;
+}
+
+.uno:hover{
+    background-color: #c0392b;
+    cursor:pointer;
+    padding:1.5em;
+transition: all 1s ease;
+}
+.dos:hover{
+    background-color: #2980b9;
+    cursor:pointer;
+    padding:3em;
+    transition: all 1s ease;
+}
+.tres:hover{
+    background-color: #27ae60;
+    cursor:pointer;
+    padding:1.5em;
+    transition: all 1s ease;
+}
+.cuatro:hover{
+    background-color: #f39c12;
+    cursor:pointer;
+    padding:1.5em;
+transition: all 1s ease;
+}
+.cinco:hover{
+    background-color: #8e44ad;
+    cursor:pointer;
+    padding:1.5em;
+transition: all 1s ease;
+}
+.seis:hover{
+    background-color: #d35400;
+    cursor:pointer;
+    padding:1.5em;
+transition: all 1s ease;
+}
+.siete:hover{
+    background-color: #16a085;
+    cursor:pointer;
+    padding:1.5em;
+transition: all 1s ease;
+}
+
+
+.actividad2 img{
+    border-radius:50%;
+    width: 150px;
+    height:150px;
+    box-shadow: 10px 10px rgba(0,0,0,0.8);
+}
+
+.actividad2 img:hover{
+    border-radius:10%;
+    transition: all ease 2s;
+    cursor:pointer;
+}
+.actividad3{
+    width:80%;
+}
+.actividad3 .activi3nombre, .activi3apellido, .activi3correo{
+    width:25%;
+}
+
+.actividad3 .activi3carnet, .activi3telefono{
+    width:12.5%;
+}
+
+.actividad3 thead tr{
+    background-color: #c0392b;
+    color:white;
+}
+
+.actividad3 tbody tr .activi3correo{
+    text-decoration: underline;
+    cursor:pointer;
+}
+
+footer p{
+    text-align: right;
+}
+
+footer{
+    padding:1em;
+    width:100%;
+}
+
+.tablainicio img{
+    width:250px;
+    height:250px;
+}
